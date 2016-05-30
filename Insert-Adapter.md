@@ -6,7 +6,7 @@ Pegasus is interspersed sdk provide another access to other advertisers' ad the 
 
 **obtain Resource File and Insert Adapter:**
 
-Resource File sdk and Insert Adapter, check out [the Insert Adapter](https://github.com/CMAdSDK/android_sdk/tree/master/Insert_adapter).
+Resource File sdk and Insert Adapter, check out [the Insert Adapter](https://github.com/CMAdSDK/InsertAdapter).
 
 
 ###1.Need access to download ads.
